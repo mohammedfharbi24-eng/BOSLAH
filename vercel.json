@@ -1,0 +1,9 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "tar -xzf site.tar.gz && cp geospatial-riyadh.html public/ && node setsite.js",
+  "outputDirectory": "public",
+  "redirects": [{ "source": "/", "destination": "/ar", "permanent": false }]
+}
