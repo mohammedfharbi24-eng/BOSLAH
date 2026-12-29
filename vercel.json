@@ -3,7 +3,7 @@
   "trailingSlash": false,
   "framework": null,
   "installCommand": "",
-  "buildCommand": "tar -xzf site.tar.gz && cp geospatial-riyadh.html public/ && node setsite.js",
+  "buildCommand": "tar -xzf site.tar.gz && cp geospatial-riyadh.html public/ && GOOGLE_SITE_VERIFICATION=ILIDVh19UTqSDaQl-HdTVGtqVifhDEIXeUbQI6cNmOY node setsite.js",
   "outputDirectory": "public",
   "redirects": [{ "source": "/", "destination": "/ar", "permanent": false }]
 }
